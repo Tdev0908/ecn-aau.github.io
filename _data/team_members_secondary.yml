@@ -9,14 +9,14 @@
   education3: 1998 -2001, PhD in ICT and Media Convergence, Department of telecommunications, DTU
   education4: 1986 -1991 M.Sc.E.E., DTU with specialization in Broadband Communications
 
-- name: Edlira Dushku
-  photo: edlira.jpg
-  info: Tenure Track Assistant Professor in Cybersecurity. Research interests - Trusted Computing, IoT Security, Cyber Resilience.
-  email: edu@es.aau.dk
-  number_educ: 3
-  education1: Postdoc at DTU, Denmark (2020-2022)
-  education2: PhD in Computer Science, Sapienza University of Rome, Italy (2016-2020)
-  education3: B.Sc. and M.Sc. in Computer Science, University of Tirana, Albania (2007, 2013)
+# - name: Edlira Dushku
+#   photo: edlira.jpg
+#   info: Tenure Track Assistant Professor in Cybersecurity. Research interests - Trusted Computing, IoT Security, Cyber Resilience.
+#   email: edu@es.aau.dk
+#   number_educ: 3
+#   education1: Postdoc at DTU, Denmark (2020-2022)
+#   education2: PhD in Computer Science, Sapienza University of Rome, Italy (2016-2020)
+#   education3: B.Sc. and M.Sc. in Computer Science, University of Tirana, Albania (2007, 2013)
 
 - name: Israel Leyva Mayorga
   photo: IsraelLeyvaMayorga.jpg
@@ -28,15 +28,6 @@
   education3: PhD in Telecommunications, Universitat Politècnica de València (UPV), Spain (2015 – 2018)
   education4: BSc in Telematics Engineering and MSc in Mobile Computing Systems, Instituto Politécnico Nacional (IPN), Mexico (2011, 2014)
 
-- name: Weifan Zhang
-  photo: WeifanZhang.jpg
-  info: PhD on the <a href="https://vbn.aau.dk/en/projects/5g-enabled-autonomous-mobile-robotic-systems">5G Enabled Autonomous Mobile Robotic Systems Project</a> (supervisor <a href="https://vbn.aau.dk/en/persons/pm">Preben E. Mogensen</a>, co-supervisor S. Kosta)
-  email: weifanzh@es.aau.dk
-  number_educ: 2
-  education1: B.Sc. in Computer Science, Henan University, China
-  education2: M.Sc. in Computer Science, Fuzhou University, China
-  education3:
-  education4:
 
 
 

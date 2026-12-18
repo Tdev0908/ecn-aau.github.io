@@ -11,6 +11,45 @@
 #   image: 
 #   excerpt:
 
+- date: 13. August 2026
+  title: "Paper accepted at INFOCOM 2027 (17% acceptance rate)"
+  url: "https://lnkd.in/p/epFDAyuM"
+  author: "Yan K. Tun, Sokol Kosta, Cedomir Stefanovic"
+  image: infocom-paper-2027.jpg
+  excerpt:
+    "We are pleased to share that our paper titled “METEOR: Multi-Class Traffic Engineering for Orbital Computing and Routing” has been accepted at IEEE INFOCOM 2027. This year, #IEEE #INFOCOM received 2388 submissions and accepted 400 papers (an acceptance rate of 16.7%). The full paper and code will be available soon. 
+    <br>
+    We are more than proud that the first author, “Sam,” was a student in Yan's “AI and Advanced Machine Learning” course in the 2nd semester of the Master's in Computer Engineering program at Aalborg University (Copenhagen Campus). 
+    <br>
+    Thus, if you are eager to be trained to become a researcher, to solve real-world problems, to go beyond the courses, and to write an A* conference paper, we are waiting for your application.
+    <br>
+    Check our Master's program [here](https://www.en.aau.dk/education/master/computer-engineering-cph#2nd-semester).
+    "
+
+- date: 13. August 2026
+  title: "Real-time Stream Data Analysis for Offshore Wind Turbine Monitoring"
+  url: ""
+  author: "R. J. Indrayanto, S. Kosta"
+  image: windturbine-illust.png
+  excerpt:
+    "
+    Our ECN group has been granted an opportunity to tackle a real-world challenge, inventing reliable, resilient, and performant ML-based solutions to efficiently transmit and analyze high-frequency, high-velocity multimodal data streams of offshore wind turbines. The project is a part of joint initiative between Electronic Systems (ES) Department and Computer Science (CS) Department. The project will focus on three main challenges:<br> 
+    <br>
+    <b>Edge intelligence</b>
+    <br>
+    Developing on turbine algorithms for feature extraction, denoising, uncertainty quantification, and event detection to minimize data volumes transmitted over constrained links.<br>                                       
+    <br>
+    <b>Resilient data movement</b>
+    <br>    
+    Designing error tolerant, cybersecure, standards compliant communication layers that respect IEC 61400 communication models while mitigating corruption and synchronizing high rate sensor streams.<br>               
+    <br>
+    <b>Population level inference from single prototypes</b>
+    <br>
+    Using Bayesian, physics informed, and simulation augmented models to extrapolate from single unit measurements to expected variability across large turbine populations, while quantifying uncertainty introduced by sensor technology, sensor placement, and data transport imperfections. <br>    
+    <br>
+    The cross-department collaboration will enable the possibility for complete end-to-end solutions, with ES supervising the IoT infrastructure, data collection, transmission, security, and edge computing for real-time wind turbine condition monitoring, while CS (Prof. Christian S. Jensen and Assoc. Prof Tung Kieu) providing solutions for the augmented intelligence on home wireless infrastructure for elderly monitoring. 
+"
+
 - date: 5. March 2026
   title: "The Chips-JU CLEVER project final review"
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7435393980596596736/"

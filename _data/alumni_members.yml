@@ -10,16 +10,36 @@
 #  education3: Postdoc POSTECH with <a href="http://caldes.ibs.re.kr/html/caldes_en/">Han Woong Yeom</a>
 #  education4: Postdoc Rutgers with <a href="http://rcem.rutgers.edu/">Sang-Wook Cheong</a>
 
+- name: Dimosthenis Iliadis-Apostolidis
+  photo: DimosthenisIliadisApostolidis.jpg
+  info: Industrial PhD on the <a href="https://ecn-aau.github.io/projects/quarc">MSCA DN QUARC project</a> at AAU and NVIDIA (supervisor S. Kosta, co-supervisor <a href="https://scholar.google.com/citations?user=RUqDe4YAAAAJ&hl=en">Juan Jose Vegas Olmos</a>). Research Interests - Software-Defined Networking (SDN), Programmable Networks, Computer/System Architecture. Now Software Applications Engineer at Microchip Technology Inc., Denmark.
+  duration: March 2023 - June 2026
+  email: dia@es.aau.dk
+  number_educ: 1
+  education1: ME in Electrical and Computer Engineering, Aristotle University of Thessaloniki, Greece
+  education2: B
+  education3:
+  education4:
 
-- name: Luca Sparapani
-  photo: luca_sparapani.jpg
-  info: Visiting Research Intern (working with S. Kosta on the on the <a href="https://ecn-aau.github.io/projects/qucisafe">QUCISAFE project</a>)
-  duration: March – July 2026
-  email: sparapani.2171093@studenti.uniroma1.it
+- name: Mieszko Jan Ferens Michalek
+  photo: mieszko.jpg
+  info: PostDoc on the <a href="https://ecn-aau.github.io/projects/qucisafe"> Thomas B. Thriges Fond QUCISAFE</a> project. Now Quantum Specialist at Terma A/S.
+  duration: June 2025 - March 2026
+  number_educ: 3
+  education1: Ph.D. in Cybersecurity (<a href="https://ecn-aau.github.io/projects/iotalentum"> MSCA ITN IoTalentum </a>, supervisor S. Kosta, co-supervisor E. Dushku), Aalborg University, Denmark
+  education2: MSc in Telecommunication Engineering, University of Valladolid, Spain
+  education3: BSc in Telecommunication Technologies Engineering, University of Valladolid, Spain
+
+- name: Weifan Zhang
+  photo: WeifanZhang.jpg
+  info: PhD on the <a href="https://vbn.aau.dk/en/projects/5g-enabled-autonomous-mobile-robotic-systems">5G Enabled Autonomous Mobile Robotic Systems Project</a> (supervisor <a href="https://vbn.aau.dk/en/persons/pm">Preben E. Mogensen</a>, co-supervisor S. Kosta)
+  duration: 2022 – 2025
+  email: weifanzh@es.aau.dk
   number_educ: 2
-  education1: BSc in Computer Engineering, Roma Tre University, Rome, Italy
-  education2: MSc in Cybersecurity (ongoing), Sapienza University of Rome, Italy
-
+  education1: B.Sc. in Computer Science, Henan University, China
+  education2: M.Sc. in Computer Science, Fuzhou University, China
+  education3:
+  education4:
 
 - name: Ting-Hui Cheng
   photo: Tinghui.jpg

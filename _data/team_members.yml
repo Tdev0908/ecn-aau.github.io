@@ -47,14 +47,24 @@
   education3: M.Sc. in Microelectronics and Computer Systems, Democritus University of Thrace, Greece
   education4: Diploma in Electrical and Computer Engineering, Democritus University of Thrace, Greece
 
-- name: Mieszko Jan Ferens Michalek
-  photo: mieszko.jpg
-  info: PostDoc on the <a href="https://ecn-aau.github.io/projects/qucisafe"> Thomas B. Thriges Fond QUCISAFE</a> project
-  email: mjfm@es.aau.dk
+- name: Seyed Mohammad Azimi-Abarghouyi
+  photo: mohammad.jpg
+  info: Tenure Track Assistant Professor
+  email: smaa@es.aau.dk
+  number_educ: 4
+  education1: Senior Researcher, Chalmers University of Technology, Sweden
+  education2: Senior Researcher and Postdoctoral Fellow, KTH Royal Institute of Technology, Sweden
+  education3: Ph.D. in Electrical Engineering, Sharif University of Technology, Iran
+  education4: M.Sc. in Electrical Engineering, Sharif University of Technology, Iran
+
+- name: Rana Walied Ahmad
+  photo: rwah.jpg
+  info: Postdoctoral Researcher. Research interests - Memristive Devices, Physics-Based Compact Modeling, Neuromorphic Computing and In-Memory Computing.
+  email: rwah@es.aau.dk
   number_educ: 3
-  education1: Ph.D. in Cybersecurity (<a href="https://ecn-aau.github.io/projects/iotalentum"> MSCA ITN IoTalentum </a>, supervisor S. Kosta, co-supervisor E. Dushku), Aalborg University, Denmark
-  education2: MSc in Telecommunication Engineering, University of Valladolid, Spain
-  education3: BSc in Telecommunication Technologies Engineering, University of Valladolid, Spain
+  education1: Ph.D. in Electrical Engineering from RWTH Aachen University, Germany (supervisor <a href="https://www.iwe.rwth-aachen.de/dasIWE2-RW.html">Prof. Dr. Rainer Waser</a> and <a href="https://www.fz-juelich.de/profile/menzel_st">Dr. Stephan Menzel</a>)
+  education2: M.Sc. in Physics, Heinrich Heine University Düsseldorf, Germany
+  education3: B.Sc. in Physics, Heinrich Heine University Düsseldorf, Germany
 
 - name: Jerónimo Sánchez García
   photo: Jeronimo.jpg
@@ -63,16 +73,6 @@
   number_educ: 2
   education1: MSc in High Performance Computing, University of A Coruña, Spain
   education2: BSc in Computer Engineering, University of Almería, Spain
-
-- name: Dimosthenis Iliadis-Apostolidis
-  photo: DimosthenisIliadisApostolidis.jpg
-  info: Industrial PhD on the <a href="https://ecn-aau.github.io/projects/quarc">MSCA DN QUARC project</a> at AAU and NVIDIA (supervisor S. Kosta, co-supervisor <a href="https://scholar.google.com/citations?user=RUqDe4YAAAAJ&hl=en">Juan Jose Vegas Olmos</a>). Research Interests - Software-Defined Networking (SDN), Programmable Networks, Computer/System Architecture
-  email: dia@es.aau.dk
-  number_educ: 1
-  education1: ME in Electrical and Computer Engineering, Aristotle University of Thessaloniki, Greece
-  education2: B
-  education3:
-  education4:
 
 - name: Ozan Karaali
   photo: OzanKaraali.jpg
@@ -93,3 +93,19 @@
   education2: B.Sc. in Web Technologies and Multimedia, University of Udine, Italy
   education3:
   education:
+
+- name: Rifqi Juli Indrayanto
+  photo: rifqi2.png
+  info: PhD on the <a href="https://ecn-aau.github.io/projects/realtimeturbine">AAU TECH Windly Project</a> (supervisor S. Kosta and co-supervisors Mustafa Özger)
+  email: rji@es.aau.dk
+  number_educ: 2
+  education1: M.Sc. in Innovative Communication Technologies and Entrepreneurship, Aalborg University, Denmark
+  education2: B.Eng. in Computer Engineering, Sepuluh Nopember Institute of Technology, Indonesia
+
+- name: Luca Sparapani
+  photo: luca_sparapani.jpg
+  info: Research Assistant at Aalborg University (AAU), working with S. Kosta on the <a href="https://ecn-aau.github.io/projects/qucisafe">QUCISAFE project</a>. Research interests - Quantum Communications, Quantum Technologies, Cybersecurity, and Quantum-Safe Networking.
+  email: lucas@es.aau.dk
+  number_educ: 2
+  education1: MSc in Cybersecurity, Sapienza University of Rome, Italy
+  education2: BSc in Computer Engineering, Roma Tre University, Rome, Italy

@@ -22,42 +22,6 @@
     display: More details
   highlight: 1
 
-- title: "CLEVER: Collaborative edge-cLoud continuum and Embedded AI for a Visionary industry of thE futuRe"
-  image: logo_clever.png
-  description: CLEVER proposes a series of innovations in hardware accelerators, design stack, and middleware software that revolutionize the ability of edge computing platforms to operate federatedly, leveraging sparse resources that are coordinated to create a powerful swarm of resources. CLEVER technologies will support the deep edge computing paradigm, moving computing services closer to the end user or the source of the data to reduce power consumption, reduce capacity requirements, and latency for mission critical applications.
-  people: Sokol Kosta (PI), Nikhil Bhagwatrao Gaikwad (Postdoc), Ralf Lübben (Visiting researcher), Nickels Witte (Research assistant), Wenrui Yu (Research assistant), Darshan Gowda (Research assistant), Xiaoyu Luo (Research assistant), Ting-Hui Cheng (Research assistant)
-  funding: EU Chips-JU & partners' countries national support (for AAU - Innovation Fund Denmark (IFD))
-  budget: € 14 974 655,00 (EU contribution € 4 497 177,77)
-  duration: 01/01/2023 → 31/12/2025
-  link:
-    url: clever
-    display: More details
-  highlight: 1
-
-- title: "QUARC: Quantum Resistant Communications: Advance Learning in applied PQC Training"
-  image: logo_quarc.jpg
-  description: QUARC will train 8 Doctoral Candidates (DCs) through an outstanding training program that includes coordinated research in different cryptography areas, focusing on implementation. QUARC is an industrial doctorate, and besides a 50% of their time located in an industrial partner, each DC will be also exposed to a set of training initiatives in the areas of relevance for industry and receive the support of an external advisory board made out of experts in the field. QUARC establishes a well-balances, interdisciplinary, intersectoral and innovative training network, with an overarching theme of quality and edginess - research as a training tool to push the current state-of-the-art in PQC.
-  people: Sokol Kosta (PI), Knud Erik Skouby (co-PI), Dimosthenis Iliadis-Apostolidis (DC), Jerónimo Sánchez García (DC)
-  funding: EU Horizon Europe MSCA DN
-  budget: € 2 215 893,60
-  duration: 01/09/2022 → 31/08/2026
-  link:
-    url: quarc
-    display: More details
-  highlight: 1
-
-- title: "MARESEC - Autonomous Mapping for Surveillance of Critical Maritime Infrastructure"
-  image: logo_nfc.webp
-  description: MARESEC demonstrates real-time seabed-to-sky mapping and surveillance of Danish critical maritime infrastructures (CMI) by developing, integrating, and validating an autonomous multi-agent marine system (AM2S).
-  people: Sokol Kosta (co-PI), Cedomir Stefanovic, Edlira Dushku, Rifqi Juli Indrayanto
-  funding: NFC Pilot Program
-  budget: 1.170.000 DKK
-  duration: 01/03/2025 → 28/02/2026
-  link:
-    url: maresec
-    display: More details
-  highlight: 1
-
 - title: "QUCISAFE: Quantum-resistant Critical Infrastructure through PQC and QKD integration in the Cloud-Edge-IoT Continuum"
   image: logo_qucisafe.png
   description: The project addresses the growing cyber threats posed by quantum computers to critical infrastructure by developing an advanced hybrid security framework that integrates Post-Quantum Cryptography (PQC) and Quantum Key Distribution (QKD) technologies. This initiative responds to the urgent need for quantum-resilient security solutions, as demonstrated by the increasing frequency and severity of cyberattacks on critical infrastructure. By combining the practical benefits of PQC, such as ease of implementation and cost-effectiveness, with the unbreakable key exchange capabilities of QKD, QUCISAFE creates a comprehensive defense mechanism tailored for the Cloud-Edge-IoT continuum.
@@ -67,5 +31,17 @@
   duration: 01/04/2025 → 30/09/2027
   link:
     url: qucisafe
+    display: More details
+  highlight: 1
+
+- title: "Windly: Real-time Stream Data Analysis for Offshore Wind Turbine Monitoring"
+  image: logo_aau_circle.png
+  description: The project stems from modern wind turbine testing and verification, where they face a series of data intensive challenges. Wind turbines—especially prototype units—generate massive volumes of heterogeneous, high frequency telemetry, including vibration and acoustic data sampled at tens of kilohertz. This volume exacerbates data transport constraints because they employ extensive instrumentation that enables high resolution condition monitoring of blades, towers, nacelles, and gearboxes—which are required by industry standards such as IEC 61400. Moreover, they are typically deployed in remote onshore or offshore locations with narrow, failure prone communication channels.
+  people: Sokol Kosta (PI), Mustafa Özger(Co-PI), Prof. Christian S. Jensen, Assoc. Prof Tung Kieu, Rifqi Juli Indrayanto (PhD student employed on the project)
+  funding: AAU TECH Strategic Funding
+  budget: € 250 000
+  duration: 01/08/2026 → 31/07/2029
+  link:
+    url: realtimeturbine
     display: More details
   highlight: 1
